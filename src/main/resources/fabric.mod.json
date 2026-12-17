@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "pochita_npc",
+  "version": "${version}",
+  "name": "Pochita NPC",
+  "description": "A first prototype for a Pochita companion NPC.",
+  "authors": ["PochitaNPC"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.pochita.PochitaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
